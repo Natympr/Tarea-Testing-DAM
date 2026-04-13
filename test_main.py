@@ -26,8 +26,8 @@ class TestEsPalindromo:
     def test_palindromo_cadena_vacia(self):
         assert es_palindromo("") is True
         
-    def test_palindromo_cadena_vacia(self):
-        assert es_palindromo("roma") is True
+    def test_palindromo(self):
+        assert es_palindromo("ama") is True
 
 
 # ─── Tests para es_primo ─────────────────────────────────────────────────────
@@ -82,5 +82,5 @@ class TestContarVocales:
     def test_numeros_y_simbolos(self):
         assert contar_vocales("123!@#") == 0
 
-    def test_python_mola(self):
-        assert contar_vocales("Python mola") == 4
+    def test_palabra(self):
+        assert contar_vocales("Natalia") == 4
